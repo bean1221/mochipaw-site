@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use · 使用条款 — MochiPaw 糯爪健康</title>
+  <style>
+    :root { --bg: #FAFAF7; --card: #FFFFFF; --surface: #F2F3EE; --mint: #36C690; --text: #1F2421; --muted: #5F6963; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; padding: 32px 20px 64px; }
+    .container { max-width: 760px; margin: 0 auto; background: var(--card); border-radius: 26px; padding: 32px 28px; box-shadow: 0 8px 28px rgba(31,36,33,0.04); }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    a.back { text-decoration: none; color: var(--mint); font-weight: 700; font-size: 14px; }
+    .lang-btn { background: var(--surface); border: none; border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 700; cursor: pointer; }
+    h1 { font-size: 26px; margin-bottom: 6px; }
+    .date { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 { font-size: 17px; margin: 22px 0 8px; }
+    p { font-size: 15px; color: var(--muted); margin-bottom: 10px; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top">
+      <a class="back" href="./index.html">← MochiPaw · 糯爪健康</a>
+      <button class="lang-btn" onclick="document.body.classList.toggle('en')">中 / EN</button>
+    </div>
+
+    <div data-lang="zh">
+      <h1>使用条款与免责声明</h1>
+      <p class="date">生效日期：2026 年 12 月 7 日</p>
+
+      <h2>1. 非兽医医疗建议免责声明</h2>
+      <p>糯爪健康（MochiPaw）仅用于个人整理宠物日常照护计划、健康档案、日记与周期提醒，<strong>不提供任何形式的兽医诊断、用药剂量处方或医疗建议</strong>。如您的宠物出现呕吐、精神萎靡、外伤或其他异常症状，请立即咨询执业兽医。</p>
+
+      <h2>2. 购买与订阅条款</h2>
+      <p>MochiPaw 提供一次性买断的 Pro 永久版及可选年费订阅。所有交易由 Apple App Store 结算；订阅类项目将在到期前 24 小时自动续费，您可随时在 iPhone「设置 → Apple ID → 订阅」中管理或取消，退款遵循 Apple 标准政策。</p>
+
+      <h2>3. 数据备份责任</h2>
+      <p>由于本应用采用纯本地优先架构，我们建议您定期使用应用内的离线 JSON 备份功能或开启系统 iCloud 备份，以防设备丢失或损坏导致数据遗失。</p>
+    </div>
+
+    <div data-lang="en">
+      <h1>Terms of Use & Medical Disclaimer</h1>
+      <p class="date">Effective Date: December 7, 2026</p>
+
+      <h2>1. Veterinary Disclaimer</h2>
+      <p>MochiPaw is a personal record-keeping and reminder tool only. It does <strong>not</strong> provide veterinary medical advice, diagnosis, or treatment recommendations. Always consult a licensed veterinarian regarding your pet's health.</p>
+
+      <h2>2. Purchases & Subscriptions</h2>
+      <p>MochiPaw offers a one-time Lifetime Pro unlock and an optional Yearly subscription processed via Apple App Store. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period in your Apple ID settings.</p>
+
+      <h2>3. Local Data Backups</h2>
+      <p>Because MochiPaw is local-first with zero developer servers, we recommend keeping iCloud Backup enabled or exporting offline JSON backups periodically.</p>
+    </div>
+  </div>
+</body>
+</html>

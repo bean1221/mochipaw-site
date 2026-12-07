@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MochiPaw · 糯爪健康 — Support & Overview</title>
+  <style>
+    :root {
+      --bg: #FAFAF7;
+      --card: #FFFFFF;
+      --surface: #F2F3EE;
+      --mint: #36C690;
+      --apricot: #FFAD4D;
+      --coral: #FF756B;
+      --text: #1F2421;
+      --muted: #66706A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 20px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; }
+    .brand { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand span { color: var(--mint); }
+    .lang-btn {
+      background: var(--surface);
+      border: none;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .hero {
+      background: var(--card);
+      border-radius: 26px;
+      padding: 32px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 28px rgba(31, 36, 33, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(54, 198, 144, 0.14);
+      color: var(--mint);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 30px; line-height: 1.25; margin-bottom: 12px; }
+    .subtitle { color: var(--muted); font-size: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 20px 0; }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 16px rgba(31, 36, 33, 0.03);
+    }
+    .card h3 { font-size: 16px; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .btn-primary { background: var(--mint); color: #fff; }
+    .btn-secondary { background: var(--surface); color: var(--text); }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline-block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">Mochi<span>Paw</span> · 糯爪健康</div>
+      <button class="lang-btn" onclick="document.body.classList.toggle('en')">中 / EN</button>
+    </div>
+
+    <section class="hero">
+      <div class="badge" data-lang="zh">纯本地 · 零追踪 · 无广告 · 一次买断</div>
+      <div class="badge" data-lang="en">100% Local · Zero Tracking · Ad-Free · One-Time Unlock</div>
+
+      <h1 data-lang="zh">平静、安心的宠物健康与日常照护档案</h1>
+      <h1 data-lang="en">A Calm, Private Pet Health & Daily Care Companion</h1>
+
+      <p class="subtitle" data-lang="zh">
+        专为猫、狗、兔、仓鼠、鸟类及各类伴侣动物打造的轻量 iOS 应用。管理每日照顾计划、图文宠物日记与月历萌照、疫苗驱虫周期提醒、体重趋势、化验单与一键导出兽医就诊摘要 PDF。
+      </p>
+      <p class="subtitle" data-lang="en">
+        Built for cats, dogs, rabbits, hamsters, birds, and all companion pets on iOS. Track daily care routines, photo diaries & calendars, vaccine/preventative cycles, weight curves, vet records, and 1-tap Vet Summary PDFs—completely offline.
+      </p>
+
+      <div class="links">
+        <a class="btn btn-primary" href="./privacy.html" data-lang="zh">隐私政策</a>
+        <a class="btn btn-primary" href="./privacy.html" data-lang="en">Privacy Policy</a>
+        <a class="btn btn-secondary" href="./terms.html" data-lang="zh">使用条款与免责声明</a>
+        <a class="btn btn-secondary" href="./terms.html" data-lang="en">Terms & Disclaimer</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3 data-lang="zh">每日照顾计划与快捷状态</h3>
+        <h3 data-lang="en">Daily Care & Quick Status Logs</h3>
+        <p data-lang="zh">支持喂食、铲屎遛弯、洗护、用药分类打卡与自定义快捷状态，防重复打卡。</p>
+        <p data-lang="en">Track feeding, walks, grooming, and meds with customizable quick status logs and duplicate protection.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="zh">宠物日记与月历照片墙</h3>
+        <h3 data-lang="en">Pet Diary & Photo Calendar</h3>
+        <p data-lang="zh">支持全文搜索、月历翻阅、图片放大保存、回收站兜底，异常观察一键汇总给兽医。</p>
+        <p data-lang="en">Full-text search, monthly photo calendar, zoom & save, Trash recovery, and automatic Vet Summary links.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="zh">支持与反馈（Support）</h3>
+        <h3 data-lang="en">Support & Feedback</h3>
+        <p data-lang="zh">如遇使用问题、备份恢复咨询或功能建议，请前往支持页面提交反馈：<a href="https://github.com/bean1221/mochipaw-site/issues" style="color:var(--mint);font-weight:700;">github.com/bean1221/mochipaw-site/issues</a></p>
+        <p data-lang="en">Need help with backups, purchases, or have a feature request? Reach us via GitHub Issues: <a href="https://github.com/bean1221/mochipaw-site/issues" style="color:var(--mint);font-weight:700;">github.com/bean1221/mochipaw-site/issues</a></p>
+      </div>
+    </div>
+
+    <footer>
+      <p data-lang="zh">© 2026 MochiPaw（糯爪健康）. 本应用仅用于个人健康记录与提醒，不构成兽医医疗建议。</p>
+      <p data-lang="en">© 2026 MochiPaw. For personal record-keeping and reminders only; not veterinary medical advice.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · 隐私政策 — MochiPaw 糯爪健康</title>
+  <style>
+    :root { --bg: #FAFAF7; --card: #FFFFFF; --surface: #F2F3EE; --mint: #36C690; --text: #1F2421; --muted: #5F6963; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; padding: 32px 20px 64px; }
+    .container { max-width: 760px; margin: 0 auto; background: var(--card); border-radius: 26px; padding: 32px 28px; box-shadow: 0 8px 28px rgba(31,36,33,0.04); }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    a.back { text-decoration: none; color: var(--mint); font-weight: 700; font-size: 14px; }
+    .lang-btn { background: var(--surface); border: none; border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 700; cursor: pointer; }
+    h1 { font-size: 26px; margin-bottom: 6px; }
+    .date { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 { font-size: 17px; margin: 22px 0 8px; }
+    p, li { font-size: 15px; color: var(--muted); }
+    ul { padding-left: 20px; margin: 6px 0; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top">
+      <a class="back" href="./index.html">← MochiPaw · 糯爪健康</a>
+      <button class="lang-btn" onclick="document.body.classList.toggle('en')">中 / EN</button>
+    </div>
+
+    <div data-lang="zh">
+      <h1>隐私政策</h1>
+      <p class="date">生效日期：2026 年 12 月 7 日</p>
+      <p><strong>糯爪健康（MochiPaw）</strong>严格遵循“隐私优先、零数据收集”原则。我们不运营任何用户后端服务器，不会收集、上传、出售或与任何第三方共享您的个人或宠物数据。</p>
+
+      <h2>1. 数据存储与 iCloud 同步</h2>
+      <p>您记录的所有宠物档案、照顾计划、日记文字与照片、体重曲线、疫苗周期及就医化验单照片均默认<strong>仅保存在您的设备本地</strong>。如您在设备中开启了 Apple iCloud，数据仅在您本人的私有 iCloud 容器中同步，开发者无法访问您的任何数据。</p>
+
+      <h2>2. 零追踪、零广告、零第三方 SDK</h2>
+      <p>本应用不集成任何广告 SDK、行为统计 SDK、第三方分析工具或跨应用追踪器，也不会请求 IDFA 追踪权限。</p>
+
+      <h2>3. 系统权限说明</h2>
+      <ul>
+        <li><strong>本地通知权限（可选）</strong>：仅用于在设备本地向您发送照顾计划与疫苗/驱虫到期提醒，不经过远程推送服务器。</li>
+        <li><strong>照片图库写入权限（可选）</strong>：仅在您主动点击“保存图片”或长按保存日记照片时，将照片写入您的系统相册。</li>
+        <li><strong>照片选择（系统安全选择器）</strong>：导入宠物头像、日记配图或化验单时，使用 iOS 系统原生 PhotosPicker，仅读取您明确选中的单张/多张照片。</li>
+      </ul>
+
+      <h2>4. 应用内购买</h2>
+      <p>Pro 版本的购买与恢复均通过 Apple App Store（StoreKit 2）直接处理，我们无法获取您的支付卡信息或 Apple ID 隐私资料。</p>
+
+      <h2>5. 数据导出与彻底删除</h2>
+      <p>您随时可通过设置页导出完整离线 JSON 备份，或通过“回收站 → 彻底删除”及卸载应用永久清除设备本地数据。</p>
+
+      <h2>6. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请通过 <a href="https://github.com/bean1221/mochipaw-site/issues" style="color:var(--mint);">支持反馈页</a> 与我们联系。</p>
+    </div>
+
+    <div data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective Date: December 7, 2026</p>
+      <p><strong>MochiPaw</strong> is built on a strict privacy-first, zero-data-collection architecture. We do not operate user servers, and we never collect, transmit, sell, or share your personal or pet data with any third party.</p>
+
+      <h2>1. On-Device Storage & Private iCloud</h2>
+      <p>All pet profiles, care schedules, diary entries, photos, weight logs, vaccine cycles, and vet attachments are stored <strong>locally on your device</strong>. If iCloud is enabled on your device, your data syncs privately through your own Apple iCloud container, which the developer cannot access.</p>
+
+      <h2>2. Zero Tracking, Zero Ads, Zero Third-Party SDKs</h2>
+      <p>MochiPaw contains no advertising SDKs, analytics trackers, or cross-app tracking identifiers.</p>
+
+      <h2>3. Device Permissions</h2>
+      <ul>
+        <li><strong>Local Notifications (Optional)</strong>: Used solely to schedule on-device reminders for care routines, vaccines, and preventatives.</li>
+        <li><strong>Photo Library Add-Only Access (Optional)</strong>: Used only when you explicitly choose to save a pet diary photo back to your Photo Library.</li>
+        <li><strong>Photo Selection</strong>: Uses Apple's system PhotosPicker so MochiPaw only accesses the specific photos you choose to attach.</li>
+      </ul>
+
+      <h2>4. In-App Purchases</h2>
+      <p>Pro purchases and restorations are processed directly by Apple via StoreKit 2. We never see your billing or payment details.</p>
+
+      <h2>5. Data Control & Deletion</h2>
+      <p>You can export your full offline JSON backup at any time, permanently erase items from Settings → Trash, or remove all local data by uninstalling the app.</p>
+
+      <h2>6. Contact</h2>
+      <p>For privacy questions, please reach out via <a href="https://github.com/bean1221/mochipaw-site/issues" style="color:var(--mint);">our Support Issues page</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
